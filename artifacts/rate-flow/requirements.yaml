@@ -1,0 +1,15 @@
+packages:
+  "framer-motion": "For premium page transitions and micro-interactions"
+  "date-fns": "For formatting entry timestamps and dates nicely"
+  "uuid": "For generating temporary unique IDs in the template builder"
+  "@types/uuid": "Types for uuid"
+
+images:
+  - path: "artifacts/rate-flow/public/images/login-bg.png"
+    description: "Abstract soft gradient background with clean geometric shapes in deep slate blue and ice white colors, professional corporate dashboard style, modern 3D depth"
+    aspect_ratio: "16:9"
+
+notes:
+  - Auth is handled via @workspace/replit-auth-web
+  - API hooks are provided in @workspace/api-client-react
+  - Csv export is implemented using native browser Blob APIs
