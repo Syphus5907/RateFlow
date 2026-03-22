@@ -5,6 +5,7 @@ import { z } from "zod/v4";
 
 export const AuthUser = z.object({
   id: z.string(),
+  username: z.string().nullable().optional(),
   email: z.string().nullable().optional(),
   firstName: z.string().nullable().optional(),
   lastName: z.string().nullable().optional(),

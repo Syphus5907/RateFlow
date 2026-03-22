@@ -1,6 +1,6 @@
 import { ReactNode } from "react";
 import { Sidebar } from "./sidebar";
-import { useAuth } from "@workspace/replit-auth-web";
+import { useAuth } from "@/lib/auth";
 import { Loader2 } from "lucide-react";
 import { Redirect } from "wouter";
 

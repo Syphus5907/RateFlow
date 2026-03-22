@@ -8,7 +8,7 @@ import {
   LogOut,
   ChevronRight
 } from "lucide-react";
-import { useAuth } from "@workspace/replit-auth-web";
+import { useAuth } from "@/lib/auth";
 import { motion } from "framer-motion";
 
 export function Sidebar() {

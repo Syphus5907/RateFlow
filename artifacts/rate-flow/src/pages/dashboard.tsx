@@ -4,7 +4,7 @@ import { useListTemplates } from "@workspace/api-client-react";
 import { Link } from "wouter";
 import { FileText, Plus, ArrowRight, Loader2, Calendar } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { useAuth } from "@workspace/replit-auth-web";
+import { useAuth } from "@/lib/auth";
 import { format } from "date-fns";
 import { motion } from "framer-motion";
 

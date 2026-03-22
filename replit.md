@@ -4,12 +4,20 @@
 
 Rate Flow is a data entry and rate tracking app with role-based access control. It's a pnpm workspace monorepo using TypeScript.
 
+## Authentication
+
+Simple username/password login (no external OAuth). Credentials are bcrypt-hashed.
+
+**Default super user account (seeded on startup):**
+- Username: `admin`
+- Password: `admin@123`
+
+New sub users must be added manually via the database or by an admin in the Users page.
+
 ## User Roles
 
 - **Super User** (`role: "super"`) — Full access: Settings, Template creation/editing, all Entries, User management, CSV/Excel download
 - **Sub User** (`role: "sub"`) — Limited: Data entry only, view own entries, CSV/Excel download (if allowed by admin)
-
-The first registered user defaults to `sub`. A super user must be manually set via the Users page or directly in the database (`UPDATE users SET role = 'super' WHERE email = 'your@email.com'`).
 
 ## Stack
 

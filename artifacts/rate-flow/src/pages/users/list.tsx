@@ -2,7 +2,7 @@ import { AppLayout } from "@/components/layout/app-layout";
 import { PageHeader } from "@/components/ui/page-header";
 import { useListUsers, useUpdateUserRole } from "@workspace/api-client-react";
 import { Redirect } from "wouter";
-import { useAuth } from "@workspace/replit-auth-web";
+import { useAuth } from "@/lib/auth";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Shield, User as UserIcon, Loader2 } from "lucide-react";
 import { toast } from "sonner";

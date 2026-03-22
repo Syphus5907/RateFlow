@@ -4,7 +4,7 @@ import { useListTemplates, useDeleteTemplate } from "@workspace/api-client-react
 import { Link, Redirect } from "wouter";
 import { Plus, Edit, Trash2, FileText, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { useAuth } from "@workspace/replit-auth-web";
+import { useAuth } from "@/lib/auth";
 import { format } from "date-fns";
 import { toast } from "sonner";
 import { useQueryClient } from "@tanstack/react-query";
