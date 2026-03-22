@@ -4,7 +4,7 @@ import { Redirect, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { LayoutDashboard, Activity, ShieldCheck, Database, Eye, EyeOff, Loader2 } from "lucide-react";
+import { LayoutDashboard, Eye, EyeOff, Loader2 } from "lucide-react";
 import { motion } from "framer-motion";
 
 export default function Login() {
@@ -119,11 +119,6 @@ export default function Login() {
             </form>
           </motion.div>
 
-          <div className="mt-12 space-y-5">
-            <Feature icon={Activity} title="Dynamic Templates" desc="Build custom forms instantly" />
-            <Feature icon={Database} title="Structured Data" desc="Collect consistent, clean entries" />
-            <Feature icon={ShieldCheck} title="Role-based Access" desc="Control exactly who sees what" />
-          </div>
         </div>
 
         <div className="text-sm text-slate-400 font-medium">
@@ -166,20 +161,6 @@ export default function Login() {
             </div>
           </motion.div>
         </div>
-      </div>
-    </div>
-  );
-}
-
-function Feature({ icon: Icon, title, desc }: { icon: any; title: string; desc: string }) {
-  return (
-    <div className="flex items-start gap-4">
-      <div className="w-10 h-10 rounded-lg bg-slate-100 flex items-center justify-center shrink-0">
-        <Icon className="w-5 h-5 text-primary" />
-      </div>
-      <div>
-        <h3 className="font-semibold text-slate-900">{title}</h3>
-        <p className="text-sm text-slate-500">{desc}</p>
       </div>
     </div>
   );
